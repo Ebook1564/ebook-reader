@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "776751847739",
+    "project_id": "ebook-bundle",
+    "storage_bucket": "ebook-bundle.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:776751847739:android:17baa5244e075ac548ff1e",
+        "android_client_info": {
+          "package_name": "com.example.ebook_new_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAToQVwHu47AR3Y-nvyFhX-9oAOxUjQkzk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
